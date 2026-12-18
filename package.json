@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-broadcast",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Send one message to several DSH sessions at once: a composer toolbar button opens a picker, and every selected session receives the same queued user message.",
   "type": "module",
   "main": "index.js",
@@ -31,7 +31,7 @@
     "multicast"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0"
+    "dsh": ">=0.2.2-rc.1 <0.4.0"
   },
   "license": "MIT",
   "author": "879745uhjun",
